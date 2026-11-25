@@ -1,0 +1,7 @@
+id = "whale"
+name = "Whale"
+version = "0.1.0"
+schema_version = 1
+authors = ["Pocus Software"]
+description = "The Pocus Software color theme, with a solid and a blurred variant."
+repository = "https://github.com/PocusSoftware/whale-theme"
