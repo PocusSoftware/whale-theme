@@ -25,7 +25,7 @@ To install it as an extension instead, clone this repo and run
 | Token | Dark | Light |
 | --- | --- | --- |
 | Keywords, operators, tags | `#749afa` | `#2f55d4` |
-| Types, properties, attributes | `#a4bcfd` | `#4b60b3` |
+| Types, properties, attributes | `#a4bcfd` | `#4f6182` |
 | Strings | `#7fd1c8` | `#0d7a70` |
 | Numbers, booleans, constants | `#b6a6f0` | `#7150cc` |
 | Functions | `#f6f7f8` | `#0e1013` |
