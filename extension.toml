@@ -1,7 +1,7 @@
 id = "whale"
 name = "Whale"
-version = "0.1.0"
+version = "0.2.0"
 schema_version = 1
 authors = ["Pocus Software"]
-description = "The Pocus Software color theme, with a solid and a blurred variant."
+description = "The Pocus Software color theme, with dark, blurred dark and light variants."
 repository = "https://github.com/PocusSoftware/whale-theme"
