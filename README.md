@@ -3,12 +3,14 @@
 The Pocus Software color theme for [Zed](https://zed.dev). It uses the same
 colors as [pocus.software](https://pocus.software) and our apps.
 
-It comes in three variants:
+It comes in four variants:
 
 - **Whale Dark**: solid background.
 - **Whale Dark (Blur)**: translucent window with the desktop blurred behind it.
 - **Whale Light**: light background with darker syntax colors that keep
   readable contrast.
+- **Whale Light (Blur)**: translucent white window with the desktop blurred
+  behind it.
 
 ## Install
 
